@@ -1,0 +1,128 @@
+
+:host {
+    display: block;
+}
+
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+    box-sizing: border-box;
+
+    padding: 30px 20px 40px;
+    text-align: center;
+
+    background-image: url('/accueil/7.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.buttonstyle1,
+.buttonstyle2 {
+    min-width: 170px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buttonstyle1 {
+    background-color: #0d811a;
+    color: white;
+    border: none;
+}
+
+.buttonstyle1:hover {
+    background-color: #0b6e16;
+}
+
+.buttonstyle2 {
+    background-color: white;
+    color: #0d811a;
+    border: 2px solid #0d811a;
+}
+
+.buttonstyle2:hover {
+    background-color: #f0f0f0;
+}
+
+/* Petits téléphones */
+@media (max-width: 375px) {
+    .logo {
+        width: 200px;
+    }
+
+    .welcome-container {
+        padding-top: 20px;
+        padding-bottom: 25px;
+    }
+
+    .buttonstyle1,
+    .buttonstyle2 {
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+}
+
+/* Téléphones plus larges */
+@media (min-width: 376px) and (max-width: 767px) {
+    .logo {
+        width: 250px;
+    }
+}
+
+/* Tablettes */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .logo {
+        width: 280px;
+    }
+}
+
+/* Ordinateurs */
+@media (min-width: 1024px) {
+    .logo {
+        width: 300px;
+    }
+}
+
+/* Écrans peu hauts */
+@media (max-height: 600px) {
+    .welcome-container {
+        padding-top: 15px;
+        padding-bottom: 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 160px;
+    }
+
+    .main {
+        gap: 8px;
+    }
+}
